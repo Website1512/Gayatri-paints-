@@ -1,0 +1,6 @@
+{
+  "name": "Gayatri Paints",
+  "description": "Manufacturer of decorative emulsions, primers, waterproofing, and industrial coatings in Uttarsanda, Kheda, Gujarat since 1984.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gayatri Paints — Decorative &amp; Industrial Coatings Manufacturer | Gujarat</title>
+    <meta
+      name="description"
+      content="Manufacturer of decorative emulsions, primers, waterproofing, and industrial coatings in Uttarsanda, Kheda, Gujarat since 1984."
+    />
+    <meta property="og:title" content="Gayatri Paints — Decorative & Industrial Coatings Manufacturer" />
+    <meta
+      property="og:description"
+      content="Four decades of lead-free decorative emulsions, epoxy primers, waterproofing, and industrial coatings from Uttarsanda, Gujarat."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-linen: #f6efe4;
+        --bg-ivory: #fbf7f0;
+        --bg-card-warm: #fffdf9;
+        --bg-indigo: #13243c;
+        --bg-indigo-deep: #0d1829;
+        --bg-teal: #153933;
+        --pigment-ochre: #f2a93b;
+        --pigment-ochre-soft: #fdf4e3;
+        --pigment-terracotta: #c84b31;
+        --pigment-terracotta-soft: #fceee9;
+        --pigment-teal-accent: #145a4d;
+        --pigment-teal-soft: #e8f4f1;
+        --pigment-indigo-soft: #edf1f8;
+        --text-ink: #13243c;
+        --text-body: #334155;
+        --text-muted: #5b6778;
+        --text-cream: #fbf7f0;
+        --text-cream-soft: #d5dce6;
+        --border-warm: #dfd5c5;
+        --border-strong: #c5b8a3;
+        --success-bg: #ecfdf5;
+        --success-border: #86efac;
+        --success-text: #14532d;
+        --error-text: #b91c1c;
+        --radius-sm: 6px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+        --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        color: var(--text-ink);
+        background-color: var(--bg-linen);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-display {
+        font-family: "Fraunces", Georgia, serif;
+        margin: 0;
+        letter-spacing: -0.025em;
+      }
+
+      .font-mono-spec {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-variant-numeric: tabular-nums;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font-family: inherit;
+        font-size: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--pigment-ochre);
+        outline-offset: 2px;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: 24px;
+      }
+
+      /* Sticky Top Stack (Announcement Bar + Navigation) */
+      .sticky-top {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+      }
+
+      /* Moving Announcement Bar */
+      .announcement-bar {
+        background-color: var(--pigment-terracotta);
+        color: var(--text-cream);
+        overflow: hidden;
+        white-space: nowrap;
+        border-bottom: 1px solid rgba(19, 36, 60, 0.14);
+      }
+
+      .announcement-track {
+        display: inline-flex;
+        align-items: center;
+        width: max-content;
+        animation: announcement-scroll 34s linear infinite;
+      }
+
+      .announcement-bar:hover .announcement-track,
+      .announcement-bar:focus-within .announcement-track {
+        animation-play-state: paused;
+      }
+
+      .announcement-group {
+        display: inline-flex;
+        align-items: center;
+        gap: 28px;
+        padding: 6px 28px 6px 0;
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.78125rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+      }
+
+      .announcement-sep {
+        color: var(--pigment-ochre);
+      }
+
+      .announcement-group a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: rgba(251, 247, 240, 0.55);
+      }
+
+      .announcement-group a:hover {
+        color: var(--pigment-ochre-soft);
+      }
+
+      @keyframes announcement-scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Top Bar Contract: strictly 3 zones */
+      .site-header {
+        background-color: rgba(251, 247, 240, 0.95);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--border-warm);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        min-height: 66px;
+      }
+
+      .brand-wordmark {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.375rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text-ink);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .header-nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .header-nav a {
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--text-body);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 6px;
+        border-bottom: 2px solid transparent;
+        transition: color 160ms var(--ease-settle), border-color 160ms var(--ease-settle);
+      }
+
+      .header-nav a:hover {
+        color: var(--pigment-terracotta);
+        border-bottom-color: var(--pigment-terracotta);
+      }
+
+      .header-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 8px 18px;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--text-cream);
+        background-color: var(--bg-indigo);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease-settle), transform 160ms var(--ease-settle);
+      }
+
+      .header-cta:hover {
+        background-color: var(--pigment-terracotta);
+        transform: translateY(-1px);
+      }
+
+      /* Buttons */
+      .btn-ochre {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 24px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--bg-indigo-deep);
+        background-color: var(--pigment-ochre);
+        border: 1px solid var(--pigment-ochre);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease-settle), transform 160ms var(--ease-settle);
+      }
+
+      .btn-ochre:hover {
+        background-color: #f6ba5c;
+        transform: translateY(-1px);
+      }
+
+      .btn-indigo {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 24px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--text-cream);
+        background-color: var(--bg-indigo);
+        border: 1px solid var(--bg-indigo);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease-settle), transform 160ms var(--ease-settle);
+      }
+
+      .btn-indigo:hover {
+        background-color: var(--pigment-terracotta);
+        border-color: var(--pigment-terracotta);
+        transform: translateY(-1px);
+      }
+
+      .btn-outline-cream {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 22px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--text-cream);
+        background-color: transparent;
+        border: 1px solid rgba(251, 247, 240, 0.36);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: border-color 160ms var(--ease-settle), background-color 160ms var(--ease-settle);
+      }
+
+      .btn-outline-cream:hover {
+        border-color: var(--text-cream);
+        background-color: rgba(251, 247, 240, 0.1);
+      }
+
+      .btn-outline-ink {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 22px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--text-ink);
+        background-color: var(--bg-card-warm);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: border-color 160ms var(--ease-settle), background-color 160ms var(--ease-settle);
+      }
+
+      .btn-outline-ink:hover {
+        border-color: var(--text-ink);
+        background-color: var(--bg-ivory);
+      }
+
+      /* Rich Prussian Indigo Hero Section */
+      .hero-section {
+        background-color: var(--bg-indigo);
+        color: var(--text-cream);
+        padding-block: 60px 48px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 48px;
+        align-items: stretch;
+      }
+
+      .hero-copy {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero-kicker {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        color: var(--pigment-ochre);
+        margin-bottom: 18px;
+      }
+
+      .hero-title {
+        font-size: clamp(2.35rem, 4.5vw, 3.85rem);
+        font-weight: 700;
+        line-height: 1.07;
+        color: var(--text-cream);
+        text-wrap: balance;
+        max-width: 15ch;
+        margin-bottom: 22px;
+      }
+
+      .hero-title em {
+        font-style: italic;
+        font-weight: 500;
+        color: var(--pigment-ochre);
+      }
+
+      .hero-subtitle {
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        color: var(--text-cream-soft);
+        max-width: 54ch;
+        margin-bottom: 30px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .hero-media {
+        position: relative;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        border: 1px solid rgba(251, 247, 240, 0.18);
+        background-color: var(--bg-indigo-deep);
+        height: 100%;
+        min-height: 370px;
+      }
+
+      .hero-media img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero-media-scrim {
+        position: absolute;
+        inset: auto 0 0 0;
+        padding: 48px 24px 20px;
+        background: linear-gradient(to top, rgba(13, 24, 41, 0.9) 0%, rgba(13, 24, 41, 0.4) 55%, transparent 100%);
+        color: var(--text-cream);
+      }
+
+      .hero-media-caption {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.125rem;
+        font-weight: 500;
+      }
+
+      .hero-media-sub {
+        font-size: 0.8125rem;
+        color: var(--text-cream-soft);
+        margin-top: 2px;
+      }
+
+      /* Full-Width 4-Pigment Key Facts Strip */
+      .facts-strip {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 44px;
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        border: 1px solid rgba(251, 247, 240, 0.16);
+      }
+
+      .fact-cell {
+        padding: 22px 24px;
+        color: var(--text-ink);
+        border-right: 1px solid rgba(19, 36, 60, 0.1);
+      }
+
+      .fact-cell:last-child {
+        border-right: none;
+      }
+
+      .fact-cell-1 {
+        background-color: var(--pigment-ochre-soft);
+      }
+      .fact-cell-2 {
+        background-color: var(--pigment-terracotta-soft);
+      }
+      .fact-cell-3 {
+        background-color: var(--pigment-teal-soft);
+      }
+      .fact-cell-4 {
+        background-color: var(--pigment-indigo-soft);
+      }
+
+      .fact-value {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.875rem;
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--text-ink);
+        margin-bottom: 6px;
+      }
+
+      .fact-label {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-body);
+      }
+
+      /* Products Section on Warm Sandstone Linen */
+      .section-linen {
+        padding-block: 76px;
+        background-color: var(--bg-linen);
+      }
+
+      .section-ivory {
+        padding-block: 76px;
+        background-color: var(--bg-ivory);
+        border-top: 1px solid var(--border-warm);
+      }
+
+      .section-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 38px;
+      }
+
+      .section-eyebrow {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--pigment-terracotta);
+        margin-bottom: 8px;
+        display: block;
+      }
+
+      .section-title {
+        font-size: clamp(1.75rem, 3vw, 2.5rem);
+        font-weight: 700;
+        line-height: 1.15;
+        text-wrap: balance;
+      }
+
+      .section-desc {
+        margin-top: 10px;
+        font-size: 1rem;
+        color: var(--text-body);
+        max-width: 60ch;
+      }
+
+      /* Segmented Category Filter Tabs */
+      .filter-bar {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 4px;
+        background-color: var(--bg-ivory);
+        border: 1px solid var(--border-warm);
+        border-radius: var(--radius-md);
+      }
+
+      .filter-btn {
+        min-height: 38px;
+        padding: 7px 14px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-body);
+        background-color: transparent;
+        border: none;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 150ms var(--ease-settle), color 150ms var(--ease-settle);
+      }
+
+      .filter-btn:hover {
+        color: var(--text-ink);
+      }
+
+      .filter-btn.is-active {
+        background-color: var(--bg-indigo);
+        color: var(--text-cream);
+        font-weight: 700;
+      }
+
+      /* Color-Accented Product Cards */
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-bottom: 48px;
+      }
+
+      .product-card {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--border-warm);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        transition: border-color 180ms var(--ease-settle), transform 180ms var(--ease-settle);
+      }
+
+      .product-card:hover {
+        border-color: var(--text-ink);
+        transform: translateY(-2px);
+      }
+
+      .product-card.is-hidden {
+        display: none;
+      }
+
+      .card-decorative {
+        background-color: #fffaf5;
+      }
+      .card-primers {
+        background-color: #f4faf8;
+      }
+      .card-industrial {
+        background-color: #f5f7fc;
+      }
+
+      .product-media {
+        aspect-ratio: 4 / 3;
+        background-color: var(--bg-indigo-deep);
+        border-bottom: 1px solid var(--border-warm);
+        overflow: hidden;
+      }
+
+      .product-media img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 240ms var(--ease-settle);
+      }
+
+      .product-card:hover .product-media img {
+        transform: scale(1.03);
+      }
+
+      .product-media-top img {
+        object-position: center 22%;
+      }
+
+      .product-body {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .product-kicker {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.75rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .kicker-terracotta {
+        color: var(--pigment-terracotta);
+      }
+      .kicker-teal {
+        color: var(--pigment-teal-accent);
+      }
+      .kicker-indigo {
+        color: #1e40af;
+      }
+
+      .product-title {
+        font-size: 1.375rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: var(--text-ink);
+      }
+
+      .product-text {
+        font-size: 0.9375rem;
+        color: var(--text-body);
+        margin-bottom: 16px;
+      }
+
+      .product-list {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--text-ink);
+        font-size: 0.9375rem;
+        font-weight: 500;
+      }
+
+      .product-list li + li {
+        margin-top: 6px;
+      }
+
+      /* Specification Matrix Table */
+      .table-wrap {
+        background-color: var(--bg-card-warm);
+        border: 1px solid var(--border-warm);
+        border-radius: var(--radius-md);
+        overflow-x: auto;
+      }
+
+      .spec-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 0.9375rem;
+      }
+
+      .spec-table th {
+        padding: 15px 20px;
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--text-cream);
+        background-color: var(--bg-indigo);
+        white-space: nowrap;
+      }
+
+      .spec-table td {
+        padding: 16px 20px;
+        color: var(--text-body);
+        border-bottom: 1px solid var(--border-warm);
+        vertical-align: top;
+      }
+
+      .spec-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .spec-table tbody tr:hover td {
+        background-color: var(--pigment-ochre-soft);
+      }
+
+      .spec-table td:first-child {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.0625rem;
+        font-weight: 700;
+        color: var(--text-ink);
+        white-space: nowrap;
+      }
+
+      /* Deep Emerald-Teal Heritage & Reviews Section */
+      .section-teal {
+        padding-block: 76px;
+        background-color: var(--bg-teal);
+        color: var(--text-cream);
+      }
+
+      .section-teal .section-title {
+        color: var(--text-cream);
+      }
+
+      .section-teal .section-eyebrow {
+        color: var(--pigment-ochre);
+      }
+
+      .section-teal .section-desc {
+        color: #d6e4e0;
+      }
+
+      .proof-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 48px;
+        align-items: start;
+      }
+
+      .heritage-points {
+        margin-top: 28px;
+        border-top: 1px solid rgba(251, 247, 240, 0.18);
+      }
+
+      .heritage-row {
+        display: grid;
+        grid-template-columns: 160px 1fr;
+        gap: 16px;
+        padding-block: 16px;
+        border-bottom: 1px solid rgba(251, 247, 240, 0.18);
+        font-size: 0.9375rem;
+      }
+
+      .heritage-label {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--pigment-ochre);
+      }
+
+      .heritage-val {
+        color: var(--text-cream);
+      }
+
+      .reviews-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .review-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid rgba(251, 247, 240, 0.2);
+      }
+
+      .review-score {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--pigment-ochre);
+        line-height: 1;
+      }
+
+      .review-card {
+        padding: 22px 24px;
+        background-color: var(--bg-ivory);
+        color: var(--text-ink);
+        border: 1px solid rgba(251, 247, 240, 0.25);
+        border-radius: var(--radius-md);
+      }
+
+      .review-quote {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        color: var(--text-ink);
+        line-height: 1.5;
+        margin-bottom: 10px;
+      }
+
+      .review-meta {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .review-header-sub {
+        font-size: 0.875rem;
+        color: #cde0db;
+      }
+
+      /* Contact & Inquiry Section */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+        align-items: start;
+      }
+
+      .inquiry-card {
+        padding: 34px;
+        background-color: var(--bg-card-warm);
+        border: 1px solid var(--border-warm);
+        border-radius: var(--radius-lg);
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .form-field-full {
+        grid-column: 1 / -1;
+      }
+
+      .form-label {
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--text-ink);
+      }
+
+      .form-input,
+      .form-select,
+      .form-textarea {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 0.9375rem;
+        color: var(--text-ink);
+        background-color: var(--bg-ivory);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        transition: border-color 150ms var(--ease-settle), background-color 150ms var(--ease-settle);
+      }
+
+      .form-textarea {
+        min-height: 96px;
+        resize: vertical;
+      }
+
+      .form-input:focus,
+      .form-select:focus,
+      .form-textarea:focus {
+        outline: none;
+        border-color: var(--pigment-terracotta);
+        background-color: #ffffff;
+      }
+
+      .form-error {
+        font-size: 0.8125rem;
+        color: var(--error-text);
+        min-height: 1.1em;
+      }
+
+      .form-actions {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin-top: 6px;
+      }
+
+      .form-confirmation {
+        display: none;
+        margin-top: 20px;
+        padding: 18px 20px;
+        background-color: var(--success-bg);
+        border: 1px solid var(--success-border);
+        border-radius: var(--radius-md);
+        color: var(--success-text);
+      }
+
+      .form-confirmation.is-visible {
+        display: block;
+      }
+
+      .form-confirmation h3 {
+        font-size: 1.0625rem;
+        color: var(--success-text);
+        margin-bottom: 6px;
+      }
+
+      .form-confirmation p {
+        font-size: 0.9375rem;
+        margin-bottom: 12px;
+      }
+
+      .details-panel {
+        padding: 34px;
+        background-color: var(--bg-indigo);
+        color: var(--text-cream);
+        border-radius: var(--radius-lg);
+      }
+
+      .details-panel h3 {
+        color: var(--text-cream);
+        font-size: 1.625rem;
+        margin-bottom: 8px;
+      }
+
+      .details-intro {
+        font-size: 0.9375rem;
+        color: var(--text-cream-soft);
+        margin-bottom: 24px;
+      }
+
+      .detail-list {
+        border-top: 1px solid rgba(251, 247, 240, 0.16);
+      }
+
+      .detail-item {
+        padding-block: 14px;
+        border-bottom: 1px solid rgba(251, 247, 240, 0.16);
+      }
+
+      .detail-key {
+        display: block;
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: var(--pigment-ochre);
+        margin-bottom: 4px;
+      }
+
+      .detail-val {
+        font-size: 0.9375rem;
+        color: var(--text-cream);
+        line-height: 1.5;
+      }
+
+      .detail-val a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: rgba(251, 247, 240, 0.45);
+      }
+
+      .detail-val a:hover {
+        text-decoration-color: var(--pigment-ochre);
+      }
+
+      .details-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      /* Footer */
+      .site-footer {
+        padding-block: 36px;
+        background-color: var(--bg-indigo-deep);
+        color: var(--text-cream);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .footer-brand {
+        font-family: "Fraunces", Georgia, serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        color: var(--text-cream);
+      }
+
+      .footer-meta {
+        font-size: 0.875rem;
+        color: var(--text-cream-soft);
+        margin-top: 4px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 22px;
+        font-size: 0.875rem;
+        color: var(--text-cream-soft);
+      }
+
+      .footer-links a:hover {
+        color: var(--pigment-ochre);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      /* Responsive Breakpoints */
+      @media (max-width: 1024px) {
+        .hero-grid,
+        .proof-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .hero-media {
+          height: auto;
+          aspect-ratio: 16 / 9;
+          min-height: 240px;
+        }
+        .products-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .facts-strip {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 720px) {
+        .container {
+          padding-inline: 16px;
+        }
+        .header-inner {
+          gap: 16px;
+          min-height: 52px;
+        }
+        .header-nav {
+          display: none;
+        }
+        .hero-section {
+          padding-block: 36px 32px;
+        }
+        .hero-media {
+          min-height: 200px;
+        }
+        .section-linen,
+        .section-ivory,
+        .section-teal {
+          padding-block: 50px;
+        }
+        .products-grid,
+        .facts-strip,
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+        .heritage-row {
+          grid-template-columns: 1fr;
+          gap: 4px;
+        }
+        .inquiry-card,
+        .details-panel {
+          padding: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <div class="sticky-top">
+      <!-- Moving Announcement Bar -->
+      <div class="announcement-bar" role="region" aria-label="Gayatri Paints announcements">
+        <div class="announcement-track">
+          <div class="announcement-group">
+            <span>Trusted Gujarat Coatings Manufacturer Since 1984</span>
+            <span class="announcement-sep" aria-hidden="true">·</span>
+            <span>4.8 / 5 Google Rating (27 Reviews)</span>
+            <span class="announcement-sep" aria-hidden="true">·</span>
+            <span>Lead-Free &amp; Eco-Friendly Formulations</span>
+            <span class="announcement-sep" aria-hidden="true">·</span>
+            <span>Retail Tins &amp; Bulk Dealer Supply · <a href="tel:+919537999770" class="tabular-nums">+91 95379 99770</a></span>
+            <span class="announcement-sep" aria-hidden="true">·</span>
+            <span>Mon – Sat: 9:30 AM – 12:00 PM &amp; 3:00 PM – 6:00 PM</span>
+            <span class="announcement-sep" aria-hidden="true">·</span>
+          </div>
+          <div class="announcement-group" aria-hidden="true">
+            <span>Trusted Gujarat Coatings Manufacturer Since 1984</span>
+            <span class="announcement-sep">·</span>
+            <span>4.8 / 5 Google Rating (27 Reviews)</span>
+            <span class="announcement-sep">·</span>
+            <span>Lead-Free &amp; Eco-Friendly Formulations</span>
+            <span class="announcement-sep">·</span>
+            <span>Retail Tins &amp; Bulk Dealer Supply · +91 95379 99770</span>
+            <span class="announcement-sep">·</span>
+            <span>Mon – Sat: 9:30 AM – 12:00 PM &amp; 3:00 PM – 6:00 PM</span>
+            <span class="announcement-sep">·</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand-wordmark">Gayatri Paints</a>
+
+          <nav class="header-nav" aria-label="Primary navigation">
+            <a href="#products">Products</a>
+            <a href="#specifications">Specifications</a>
+            <a href="#heritage">Heritage</a>
+            <a href="#reviews">Reviews</a>
+          </nav>
+
+          <a href="#contact" class="header-cta">Request Quote</a>
+        </div>
+      </header>
+    </div>
+
+    <main>
+      <!-- Rich Prussian Indigo Hero Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="hero-kicker">
+                <span>Uttarsanda, Kheda, Gujarat</span>
+                <span aria-hidden="true">·</span>
+                <span>Est. 1984</span>
+                <span aria-hidden="true">·</span>
+                <span>Lead-Free Coatings</span>
+              </div>
+
+              <h1 class="hero-title">Colouring Homes &amp; Industry <em>Since 1984.</em></h1>
+
+              <p class="hero-subtitle">
+                Founded as a partnership by Anil Parikh and Uday Prajapati in Gujarat, Gayatri Paints crafts
+                smooth-finish decorative emulsions, epoxy red oxide primers, waterproofing systems, and durable
+                industrial coatings at honest factory pricing.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn-ochre">Request a Coating Quote</a>
+                <a href="tel:+919537999770" class="btn-outline-cream tabular-nums">Call +91 95379 99770</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <img
+                src="public/assets/aistudio/shared_image_6fb42659.jpg"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/shared_image_6fb42659.jpg';}"
+                alt="Quality inspection of freshly mixed crimson, magenta, yellow, and blue paint batches at Gayatri Paints"
+                referrerpolicy="no-referrer"
+              />
+              <div class="hero-media-scrim">
+                <div class="hero-media-caption">Batch-Tested Colour &amp; Smooth Finish</div>
+                <div class="hero-media-sub">Lead-free decorative &amp; industrial formulations from Uttarsanda, Gujarat</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Pigment Key Facts Strip -->
+          <div class="facts-strip" aria-label="Company overview metrics">
+            <div class="fact-cell fact-cell-1">
+              <div class="fact-value tabular-nums">1984</div>
+              <div class="fact-label">Founded in Gujarat (4+ decades)</div>
+            </div>
+            <div class="fact-cell fact-cell-2">
+              <div class="fact-value tabular-nums">4.8 / 5</div>
+              <div class="fact-label">Google rating across 27 reviews</div>
+            </div>
+            <div class="fact-cell fact-cell-3">
+              <div class="fact-value">Lead-Free</div>
+              <div class="fact-label">Smooth shine &amp; eco-friendly formulas</div>
+            </div>
+            <div class="fact-cell fact-cell-4">
+              <div class="fact-value">Retail &amp; Bulk</div>
+              <div class="fact-label">Direct tins &amp; multi-state dealer network</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products & Capabilities Section on Warm Linen -->
+      <section id="products" class="section-linen">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">01. Product Catalogue</span>
+              <h2 class="section-title">Coatings Built for Every Surface</h2>
+              <p class="section-desc">
+                Practical, budget-conscious formulations engineered for high coverage, lasting shine, and dependable
+                adhesion across walls, wood, and steel.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter product categories">
+              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+                All Coatings
+              </button>
+              <button type="button" class="filter-btn" data-filter="decorative" role="tab" aria-selected="false">
+                Decorative
+              </button>
+              <button type="button" class="filter-btn" data-filter="primers" role="tab" aria-selected="false">
+                Primers &amp; Prep
+              </button>
+              <button type="button" class="filter-btn" data-filter="industrial" role="tab" aria-selected="false">
+                Industrial &amp; Waterproofing
+              </button>
+            </div>
+          </div>
+
+          <div class="products-grid" id="products-grid">
+            <article class="product-card card-decorative" data-category="decorative">
+              <div class="product-media">
+                <img
+                src="public/assets/aistudio/shared_image_fd506248.jpg"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/shared_image_fd506248.jpg';}"
+                alt="Rows of filled decorative paint drums in yellow, orange, crimson, and blue finishes"
+                referrerpolicy="no-referrer"
+              />
+              </div>
+              <div class="product-body">
+                <div class="product-kicker kicker-terracotta">01. Decorative Coatings</div>
+                <h3 class="product-title">Interior &amp; Exterior Finishes</h3>
+                <p class="product-text">
+                  Vibrant architectural paints crafted for smooth wall finish, lasting colour depth, and easy washable
+                  maintenance.
+                </p>
+                <ul class="product-list">
+                  <li>Interior &amp; Exterior Emulsions</li>
+                  <li>Distempers (including washable variants)</li>
+                  <li>Synthetic Enamels &amp; Wall Putty</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="product-card card-primers" data-category="primers">
+              <div class="product-media">
+                <img
+                src="public/assets/aistudio/shared_image_aa7aaf39.jpg"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/shared_image_aa7aaf39.jpg';}"
+                alt="Precision dispensing nozzles filling primer, base coat, and tinting tins"
+                referrerpolicy="no-referrer"
+              />
+              </div>
+              <div class="product-body">
+                <div class="product-kicker kicker-teal">02. Primers &amp; Surface Prep</div>
+                <h3 class="product-title">Base Coats &amp; Epoxy Primers</h3>
+                <p class="product-text">
+                  Strong substrate sealing and anti-corrosive grip formulated for masonry plaster, woodwork, and heavy
+                  steelwork.
+                </p>
+                <ul class="product-list">
+                  <li>Cement, Wood &amp; Metal Primers</li>
+                  <li>Water-Based &amp; Oil-Based Variants</li>
+                  <li>Epoxy Red Oxide Primers</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="product-card card-industrial" data-category="industrial">
+              <div class="product-media product-media-top">
+                <img
+                src="public/assets/aistudio/shared_image_0b246820.jpg"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/shared_image_0b246820.jpg';}"
+                alt="Automated industrial and protective coating drum line overseen by factory technician"
+                referrerpolicy="no-referrer"
+              />
+              </div>
+              <div class="product-body">
+                <div class="product-kicker kicker-indigo">03. Protective &amp; Specialty</div>
+                <h3 class="product-title">Industrial &amp; Waterproofing</h3>
+                <p class="product-text">
+                  Weather-shielding and industrial protective coats designed to endure intense Gujarat heat and heavy
+                  monsoon rain.
+                </p>
+                <ul class="product-list">
+                  <li>Industrial Protective Paints</li>
+                  <li>Terrace &amp; Exterior Waterproofing</li>
+                  <li>Specialized Wood &amp; Metal Coatings</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Buyer Specification Matrix -->
+          <div id="specifications" class="table-wrap">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Project Type</th>
+                  <th>Recommended System</th>
+                  <th>Key Performance Focus</th>
+                  <th>Order Scale</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Interior Walls</td>
+                  <td>Wall Putty + Cement Primer + Emulsion / Washable Distemper</td>
+                  <td>Smooth finish, lead-free indoor safety, rich coverage</td>
+                  <td>Retail Tins &amp; Bulk Packs</td>
+                </tr>
+                <tr>
+                  <td>Exterior Facades</td>
+                  <td>Exterior Primer + Weatherproof Exterior Emulsion</td>
+                  <td>High opacity, UV resistance, rain &amp; dust protection</td>
+                  <td>Project &amp; Dealer Supply</td>
+                </tr>
+                <tr>
+                  <td>Metal &amp; Fabrication</td>
+                  <td>Epoxy Red Oxide / Metal Primer + Industrial Enamel</td>
+                  <td>Anti-rust barrier, strong adhesion, durable gloss</td>
+                  <td>Industrial Drums &amp; Tins</td>
+                </tr>
+                <tr>
+                  <td>Waterproofing &amp; Wood</td>
+                  <td>Waterproofing Sealant / Wood Primer &amp; Protective Coat</td>
+                  <td>Moisture sealing, crack bridging, lasting surface life</td>
+                  <td>Retail &amp; Contractor Supply</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heritage & Reviews Section on Deep Teal -->
+      <section id="heritage" class="section-teal">
+        <div class="container">
+          <div class="proof-grid">
+            <div>
+              <span class="section-eyebrow">02. Our Story &amp; Footprint</span>
+              <h2 class="section-title">Four Decades of Manufacturing in Kheda, Gujarat</h2>
+              <p class="section-desc">
+                Started in 1984 as a partnership by Anil Parikh and Uday Prajapati, Gayatri Paints has grown out of
+                Uttarsanda into a trusted regional manufacturer serving homeowners, contractors, and trade stockists
+                across multiple Indian states.
+              </p>
+
+              <div class="heritage-points">
+                <div class="heritage-row">
+                  <span class="heritage-label">Founders</span>
+                  <span class="heritage-val">Anil Parikh &amp; Uday Prajapati (Partnership, Est. 1984)</span>
+                </div>
+                <div class="heritage-row">
+                  <span class="heritage-label">Factory Base</span>
+                  <span class="heritage-val">Behind Nagnath Mahadev, Fatepura Road, Uttarsanda, Kheda, Gujarat 387370</span>
+                </div>
+                <div class="heritage-row">
+                  <span class="heritage-label">Quality Promise</span>
+                  <span class="heritage-val">Lead-free &amp; eco-friendly formulas, smooth finish, superior shine &amp; coverage</span>
+                </div>
+                <div class="heritage-row">
+                  <span class="heritage-label">Supply Network</span>
+                  <span class="heritage-val">Economical factory pricing for retail tins, bulk sites, and multi-state dealers</span>
+                </div>
+              </div>
+            </div>
+
+            <div id="reviews" class="reviews-stack">
+              <div class="review-header">
+                <div>
+                  <h2 class="section-title" style="font-size: 1.625rem">Customer Reviews</h2>
+                  <p class="review-header-sub">Verified Google rating for Gayatri Paint, Uttarsanda</p>
+                </div>
+                <div class="review-score tabular-nums">4.8 / 5 (27)</div>
+              </div>
+
+              <article class="review-card">
+                <p class="review-quote">
+                  &ldquo;All products are good in quality n cheaper than other brand.&rdquo;
+                </p>
+                <div class="review-meta">Google Review · Value &amp; Quality</div>
+              </article>
+
+              <article class="review-card">
+                <p class="review-quote">
+                  &ldquo;Great quality paints at a very affordable price.&rdquo;
+                </p>
+                <div class="review-meta">Google Review · 5.0 Rated Feedback</div>
+              </article>
+
+              <article class="review-card">
+                <p class="review-quote">
+                  &ldquo;They also offer timely delivery, which saved me a lot of hassle.&rdquo;
+                </p>
+                <div class="review-meta">Google Review · Reliable Dispatch</div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote Inquiry & Direct Contact Section on Warm Ivory -->
+      <section id="contact" class="section-ivory">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="inquiry-card">
+              <span class="section-eyebrow">03. Trade &amp; Retail Inquiries</span>
+              <h2 class="section-title">Request a Quote or Stockist Info</h2>
+              <p class="section-desc">
+                Share your project type, order scale, and city to receive recommended coating specs and factory pricing.
+              </p>
+
+              <form id="quote-form" class="form-grid" novalidate>
+                <div class="form-field">
+                  <label class="form-label" for="buyer-name">Your Name</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="buyer-name"
+                    name="name"
+                    placeholder="e.g. Rajesh Patel"
+                    required
+                  />
+                  <span class="form-error" id="error-name"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="buyer-phone">Phone / WhatsApp Number</label>
+                  <input
+                    class="form-input tabular-nums"
+                    type="tel"
+                    id="buyer-phone"
+                    name="phone"
+                    placeholder="e.g. 98250 12345"
+                    required
+                  />
+                  <span class="form-error" id="error-phone"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="project-type">Project Type</label>
+                  <select class="form-select" id="project-type" name="projectType">
+                    <option value="Interior Walls">Interior Walls (Emulsion / Distemper / Putty)</option>
+                    <option value="Exterior Facades">Exterior Facades</option>
+                    <option value="Metal & Industrial">Metal &amp; Industrial Coatings</option>
+                    <option value="Waterproofing">Waterproofing &amp; Terrace Protection</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="order-scale">Order Scale</label>
+                  <select class="form-select" id="order-scale" name="orderScale">
+                    <option value="Retail Tins">Retail Tins (Home / Small Site)</option>
+                    <option value="Bulk / Contractor Order">Bulk / Contractor Order</option>
+                    <option value="Dealer / Stockist Inquiry">Dealer / Stockist Supply</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label class="form-label" for="buyer-location">City / District (to confirm nearby stockists)</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="buyer-location"
+                    name="location"
+                    placeholder="e.g. Nadiad, Anand, Vadodara, Ahmedabad"
+                    required
+                  />
+                  <span class="form-error" id="error-location"></span>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label class="form-label" for="buyer-notes">Quantity or Surface Notes (Optional)</label>
+                  <textarea
+                    class="form-textarea"
+                    id="buyer-notes"
+                    name="notes"
+                    placeholder="Approximate sq. ft., litres needed, or specific primer/finish requirement..."
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn-indigo">Prepare Inquiry &amp; WhatsApp Quote</button>
+                  <a href="tel:+919537999770" class="btn-outline-ink tabular-nums">Call +91 95379 99770</a>
+                </div>
+              </form>
+
+              <div id="form-confirmation" class="form-confirmation" role="status" aria-live="polite">
+                <h3>Inquiry Summary Ready</h3>
+                <p id="confirmation-summary"></p>
+                <a
+                  id="whatsapp-send-link"
+                  href="https://wa.me/919537999770"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-indigo"
+                >
+                  Send Directly on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <aside class="details-panel" aria-label="Contact and factory location">
+              <h3>Factory &amp; Trade Desk</h3>
+              <p class="details-intro">
+                Connect directly with our Uttarsanda manufacturing unit for trade rates, shade options, and dispatch
+                timings.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-item">
+                  <span class="detail-key">Phone &amp; WhatsApp</span>
+                  <div class="detail-val tabular-nums">
+                    <a href="tel:+919537999770">+91 95379 99770</a>
+                  </div>
+                </div>
+
+                <div class="detail-item">
+                  <span class="detail-key">Factory Address</span>
+                  <div class="detail-val">
+                    Behind Nagnath Mahadev, Fatepura Road,<br />
+                    Uttarsanda, Dist. Kheda, Gujarat 387370
+                  </div>
+                </div>
+
+                <div class="detail-item">
+                  <span class="detail-key">Business Hours</span>
+                  <div class="detail-val tabular-nums">
+                    Mon – Sat: 9:30 AM – 12:00 PM &amp; 3:00 PM – 6:00 PM<br />
+                    Opens 9:30 AM (Call ahead for bulk pickups)
+                  </div>
+                </div>
+
+                <div class="detail-item">
+                  <span class="detail-key">Online Profiles</span>
+                  <div class="detail-val">
+                    <a href="https://gayatripaints.com" target="_blank" rel="noopener noreferrer">gayatripaints.com</a>
+                    <span aria-hidden="true"> · </span>
+                    <a
+                      href="https://www.instagram.com/gayatripaints_uttarsanda/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      @gayatripaints_uttarsanda
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="details-actions">
+                <a
+                  href="https://maps.google.com/?q=Gayatri+Paints+Fatepura+Road+Uttarsanda+Kheda+Gujarat+387370"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-ochre"
+                >
+                  Open Directions
+                </a>
+                <a
+                  href="https://wa.me/919537999770"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline-cream"
+                >
+                  WhatsApp Chat
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-brand">Gayatri Paints</div>
+          <div class="footer-meta tabular-nums">
+            Uttarsanda, Kheda, Gujarat 387370 · © 1984–2026 Gayatri Paints
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#products">Products</a>
+          <a href="#specifications">Specifications</a>
+          <a href="#heritage">About Us</a>
+          <a href="tel:+919537999770" class="tabular-nums">+91 95379 99770</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        // Product Category Filter
+        var filterButtons = document.querySelectorAll(".filter-btn");
+        var productCards = document.querySelectorAll(".product-card");
+
+        filterButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var selected = btn.getAttribute("data-filter");
+
+            filterButtons.forEach(function (b) {
+              b.classList.remove("is-active");
+              b.setAttribute("aria-selected", "false");
+            });
+            btn.classList.add("is-active");
+            btn.setAttribute("aria-selected", "true");
+
+            productCards.forEach(function (card) {
+              var category = card.getAttribute("data-category");
+              if (selected === "all" || category === selected) {
+                card.classList.remove("is-hidden");
+              } else {
+                card.classList.add("is-hidden");
+              }
+            });
+          });
+        });
+
+        // Quote Inquiry Form Validation & WhatsApp Link Builder
+        var form = document.getElementById("quote-form");
+        var confirmation = document.getElementById("form-confirmation");
+        var summaryEl = document.getElementById("confirmation-summary");
+        var waLink = document.getElementById("whatsapp-send-link");
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          var nameInput = document.getElementById("buyer-name");
+          var phoneInput = document.getElementById("buyer-phone");
+          var locationInput = document.getElementById("buyer-location");
+          var projectSelect = document.getElementById("project-type");
+          var scaleSelect = document.getElementById("order-scale");
+          var notesInput = document.getElementById("buyer-notes");
+
+          var errName = document.getElementById("error-name");
+          var errPhone = document.getElementById("error-phone");
+          var errLocation = document.getElementById("error-location");
+
+          errName.textContent = "";
+          errPhone.textContent = "";
+          errLocation.textContent = "";
+
+          var nameVal = nameInput.value.trim();
+          var phoneVal = phoneInput.value.trim();
+          var digitsOnly = phoneVal.replace(/\D/g, "");
+          var locationVal = locationInput.value.trim();
+
+          var valid = true;
+
+          if (nameVal.length < 2) {
+            errName.textContent = "Please enter your name.";
+            valid = false;
+          }
+
+          if (digitsOnly.length < 10) {
+            errPhone.textContent = "Please enter a valid 10-digit phone number.";
+            valid = false;
+          }
+
+          if (locationVal.length < 2) {
+            errLocation.textContent = "Please enter your city or district.";
+            valid = false;
+          }
+
+          if (!valid) {
+            confirmation.classList.remove("is-visible");
+            return;
+          }
+
+          var projectVal = projectSelect.value;
+          var scaleVal = scaleSelect.value;
+          var notesVal = notesInput.value.trim();
+
+          summaryEl.textContent =
+            "Thank you, " +
+            nameVal +
+            ". Your inquiry for " +
+            projectVal +
+            " (" +
+            scaleVal +
+            ") in " +
+            locationVal +
+            " is ready to send to Gayatri Paints.";
+
+          var waMessage =
+            "Hello Gayatri Paints,\n" +
+            "Name: " + nameVal + "\n" +
+            "Phone: " + phoneVal + "\n" +
+            "Location: " + locationVal + "\n" +
+            "Project Type: " + projectVal + "\n" +
+            "Order Scale: " + scaleVal +
+            (notesVal ? "\nNotes: " + notesVal : "");
+
+          waLink.setAttribute(
+            "href",
+            "https://wa.me/919537999770?text=" + encodeURIComponent(waMessage)
+          );
+          confirmation.classList.add("is-visible");
+        });
+      })();
+    </script>
+  </body>
+</html>
